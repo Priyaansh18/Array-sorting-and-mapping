@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JS Array sorting</title>
+    <style>
+     
+    </style>
+</head>
+
+<body>
+
+<button onclick="play()">play</button>
+<p id="game"></p>
+
+
+    <script>
+        function play() {
+            let useranswer=prompt("What is 8x5");
+ if (eval(useranswer)===40){
+    document.getElementById("game").innerHTML ="correct";
+        }
+
+  else {
+     document.getElementById("game").innerHTML = "wrong";
+}
+        }
+    </script>
+
+
+</body>
+
+</html>
